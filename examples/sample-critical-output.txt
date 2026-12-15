@@ -1,0 +1,86 @@
+Browser Forensics Artifact Integrity Checker
+============================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - browser-collection-1: 0.0/100 (critical)
+  - browser-collection-2: 0.0/100 (high)
+  - browser-collection-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] browser-collection-1: Artifact hashes not verified
+  Unverified copies cannot prove the evidence is unchanged.
+  Fix: Hash at collection and verify before analysis.
+[CRITICAL] browser-collection-1: Profile not copied forensically
+  Opening a live profile alters timestamps and databases.
+  Fix: Copy profiles with forensic methods before any parsing.
+[CRITICAL] browser-collection-2: Artifact hashes not verified
+  Unverified copies cannot prove the evidence is unchanged.
+  Fix: Hash at collection and verify before analysis.
+[CRITICAL] browser-collection-2: Profile not copied forensically
+  Opening a live profile alters timestamps and databases.
+  Fix: Copy profiles with forensic methods before any parsing.
+[CRITICAL] browser-collection-3: Artifact hashes not verified
+  Unverified copies cannot prove the evidence is unchanged.
+  Fix: Hash at collection and verify before analysis.
+[CRITICAL] browser-collection-3: Profile not copied forensically
+  Opening a live profile alters timestamps and databases.
+  Fix: Copy profiles with forensic methods before any parsing.
+[HIGH] browser-collection-1: SQLite WAL files not included
+  Recent history often lives only in write-ahead logs.
+  Fix: Collect database, WAL and SHM files together.
+[HIGH] browser-collection-1: Timezone basis not documented
+  Browser timestamps misread by hours break timelines.
+  Fix: Document UTC basis, local offset and clock skew.
+[HIGH] browser-collection-1: Parsing tool not validated
+  Unvalidated parsers drop or misread records silently.
+  Fix: Validate the parser against known test profiles.
+[HIGH] browser-collection-2: SQLite WAL files not included
+  Recent history often lives only in write-ahead logs.
+  Fix: Collect database, WAL and SHM files together.
+[HIGH] browser-collection-2: Timezone basis not documented
+  Browser timestamps misread by hours break timelines.
+  Fix: Document UTC basis, local offset and clock skew.
+[HIGH] browser-collection-2: Parsing tool not validated
+  Unvalidated parsers drop or misread records silently.
+  Fix: Validate the parser against known test profiles.
+[HIGH] browser-collection-3: SQLite WAL files not included
+  Recent history often lives only in write-ahead logs.
+  Fix: Collect database, WAL and SHM files together.
+[HIGH] browser-collection-3: Timezone basis not documented
+  Browser timestamps misread by hours break timelines.
+  Fix: Document UTC basis, local offset and clock skew.
+[HIGH] browser-collection-3: Parsing tool not validated
+  Unvalidated parsers drop or misread records silently.
+  Fix: Validate the parser against known test profiles.
+[MEDIUM] browser-collection-1: Raw exports not preserved
+  Only screenshots survive means nothing can be re-examined.
+  Fix: Preserve raw databases and full exports with the case.
+[MEDIUM] browser-collection-1: Private-browsing gaps not noted
+  Absence of history is not absence of activity.
+  Fix: Record private-mode and clearing gaps in the report.
+[MEDIUM] browser-collection-2: Raw exports not preserved
+  Only screenshots survive means nothing can be re-examined.
+  Fix: Preserve raw databases and full exports with the case.
+[MEDIUM] browser-collection-2: Private-browsing gaps not noted
+  Absence of history is not absence of activity.
+  Fix: Record private-mode and clearing gaps in the report.
+[MEDIUM] browser-collection-3: Raw exports not preserved
+  Only screenshots survive means nothing can be re-examined.
+  Fix: Preserve raw databases and full exports with the case.
+[MEDIUM] browser-collection-3: Private-browsing gaps not noted
+  Absence of history is not absence of activity.
+  Fix: Record private-mode and clearing gaps in the report.
+[LOW] browser-collection-1: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+[LOW] browser-collection-2: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+[LOW] browser-collection-3: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

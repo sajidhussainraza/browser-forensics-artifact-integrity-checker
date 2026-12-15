@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "collections": [
+    {
+      "id": "browser-collection-1",
+      "criticality": "critical",
+      "profile_copied_forensically": true,
+      "hashes_verified": true,
+      "sqlite_wal_included": true,
+      "timezone_basis_documented": true,
+      "tool_validated": true,
+      "private_browsing_gaps_noted": true,
+      "exports_preserved_raw": true,
+      "analyst_notes_signed": true
+    },
+    {
+      "id": "browser-collection-2",
+      "criticality": "high",
+      "profile_copied_forensically": true,
+      "hashes_verified": true,
+      "sqlite_wal_included": true,
+      "timezone_basis_documented": true,
+      "tool_validated": true,
+      "private_browsing_gaps_noted": true,
+      "exports_preserved_raw": true,
+      "analyst_notes_signed": true
+    },
+    {
+      "id": "browser-collection-3",
+      "criticality": "medium",
+      "profile_copied_forensically": true,
+      "hashes_verified": true,
+      "sqlite_wal_included": true,
+      "timezone_basis_documented": true,
+      "tool_validated": true,
+      "private_browsing_gaps_noted": true,
+      "exports_preserved_raw": true,
+      "analyst_notes_signed": true
+    }
+  ]
+}

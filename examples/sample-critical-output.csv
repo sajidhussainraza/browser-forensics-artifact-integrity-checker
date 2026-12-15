@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,browser-collection-1,hashes_verified,Artifact hashes not verified,Unverified copies cannot prove the evidence is unchanged.,Hash at collection and verify before analysis.,0.0,F,CRITICAL
+critical,browser-collection-1,profile_copied_forensically,Profile not copied forensically,Opening a live profile alters timestamps and databases.,Copy profiles with forensic methods before any parsing.,0.0,F,CRITICAL
+critical,browser-collection-2,hashes_verified,Artifact hashes not verified,Unverified copies cannot prove the evidence is unchanged.,Hash at collection and verify before analysis.,0.0,F,CRITICAL
+critical,browser-collection-2,profile_copied_forensically,Profile not copied forensically,Opening a live profile alters timestamps and databases.,Copy profiles with forensic methods before any parsing.,0.0,F,CRITICAL
+critical,browser-collection-3,hashes_verified,Artifact hashes not verified,Unverified copies cannot prove the evidence is unchanged.,Hash at collection and verify before analysis.,0.0,F,CRITICAL
+critical,browser-collection-3,profile_copied_forensically,Profile not copied forensically,Opening a live profile alters timestamps and databases.,Copy profiles with forensic methods before any parsing.,0.0,F,CRITICAL
+high,browser-collection-1,sqlite_wal_included,SQLite WAL files not included,Recent history often lives only in write-ahead logs.,"Collect database, WAL and SHM files together.",0.0,F,CRITICAL
+high,browser-collection-1,timezone_basis_documented,Timezone basis not documented,Browser timestamps misread by hours break timelines.,"Document UTC basis, local offset and clock skew.",0.0,F,CRITICAL
+high,browser-collection-1,tool_validated,Parsing tool not validated,Unvalidated parsers drop or misread records silently.,Validate the parser against known test profiles.,0.0,F,CRITICAL
+high,browser-collection-2,sqlite_wal_included,SQLite WAL files not included,Recent history often lives only in write-ahead logs.,"Collect database, WAL and SHM files together.",0.0,F,CRITICAL
+high,browser-collection-2,timezone_basis_documented,Timezone basis not documented,Browser timestamps misread by hours break timelines.,"Document UTC basis, local offset and clock skew.",0.0,F,CRITICAL
+high,browser-collection-2,tool_validated,Parsing tool not validated,Unvalidated parsers drop or misread records silently.,Validate the parser against known test profiles.,0.0,F,CRITICAL
+high,browser-collection-3,sqlite_wal_included,SQLite WAL files not included,Recent history often lives only in write-ahead logs.,"Collect database, WAL and SHM files together.",0.0,F,CRITICAL
+high,browser-collection-3,timezone_basis_documented,Timezone basis not documented,Browser timestamps misread by hours break timelines.,"Document UTC basis, local offset and clock skew.",0.0,F,CRITICAL
+high,browser-collection-3,tool_validated,Parsing tool not validated,Unvalidated parsers drop or misread records silently.,Validate the parser against known test profiles.,0.0,F,CRITICAL
+medium,browser-collection-1,exports_preserved_raw,Raw exports not preserved,Only screenshots survive means nothing can be re-examined.,Preserve raw databases and full exports with the case.,0.0,F,CRITICAL
+medium,browser-collection-1,private_browsing_gaps_noted,Private-browsing gaps not noted,Absence of history is not absence of activity.,Record private-mode and clearing gaps in the report.,0.0,F,CRITICAL
+medium,browser-collection-2,exports_preserved_raw,Raw exports not preserved,Only screenshots survive means nothing can be re-examined.,Preserve raw databases and full exports with the case.,0.0,F,CRITICAL
+medium,browser-collection-2,private_browsing_gaps_noted,Private-browsing gaps not noted,Absence of history is not absence of activity.,Record private-mode and clearing gaps in the report.,0.0,F,CRITICAL
+medium,browser-collection-3,exports_preserved_raw,Raw exports not preserved,Only screenshots survive means nothing can be re-examined.,Preserve raw databases and full exports with the case.,0.0,F,CRITICAL
+medium,browser-collection-3,private_browsing_gaps_noted,Private-browsing gaps not noted,Absence of history is not absence of activity.,Record private-mode and clearing gaps in the report.,0.0,F,CRITICAL
+low,browser-collection-1,analyst_notes_signed,Analyst notes not signed,Unsigned notes weaken the examination record.,Sign and date contemporaneous analyst notes.,0.0,F,CRITICAL
+low,browser-collection-2,analyst_notes_signed,Analyst notes not signed,Unsigned notes weaken the examination record.,Sign and date contemporaneous analyst notes.,0.0,F,CRITICAL
+low,browser-collection-3,analyst_notes_signed,Analyst notes not signed,Unsigned notes weaken the examination record.,Sign and date contemporaneous analyst notes.,0.0,F,CRITICAL

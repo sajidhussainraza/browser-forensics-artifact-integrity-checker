@@ -1,0 +1,221 @@
+{
+  "tool": "browser-forensics-artifact-integrity-checker",
+  "version": "1.0.0",
+  "title": "Browser Forensics Artifact Integrity Checker",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "browser-collection-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "browser-collection-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "browser-collection-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "browser-collection-1",
+      "id": "hashes_verified",
+      "title": "Artifact hashes not verified",
+      "detail": "Unverified copies cannot prove the evidence is unchanged.",
+      "fix": "Hash at collection and verify before analysis."
+    },
+    {
+      "severity": "critical",
+      "subject": "browser-collection-1",
+      "id": "profile_copied_forensically",
+      "title": "Profile not copied forensically",
+      "detail": "Opening a live profile alters timestamps and databases.",
+      "fix": "Copy profiles with forensic methods before any parsing."
+    },
+    {
+      "severity": "critical",
+      "subject": "browser-collection-2",
+      "id": "hashes_verified",
+      "title": "Artifact hashes not verified",
+      "detail": "Unverified copies cannot prove the evidence is unchanged.",
+      "fix": "Hash at collection and verify before analysis."
+    },
+    {
+      "severity": "critical",
+      "subject": "browser-collection-2",
+      "id": "profile_copied_forensically",
+      "title": "Profile not copied forensically",
+      "detail": "Opening a live profile alters timestamps and databases.",
+      "fix": "Copy profiles with forensic methods before any parsing."
+    },
+    {
+      "severity": "critical",
+      "subject": "browser-collection-3",
+      "id": "hashes_verified",
+      "title": "Artifact hashes not verified",
+      "detail": "Unverified copies cannot prove the evidence is unchanged.",
+      "fix": "Hash at collection and verify before analysis."
+    },
+    {
+      "severity": "critical",
+      "subject": "browser-collection-3",
+      "id": "profile_copied_forensically",
+      "title": "Profile not copied forensically",
+      "detail": "Opening a live profile alters timestamps and databases.",
+      "fix": "Copy profiles with forensic methods before any parsing."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-1",
+      "id": "sqlite_wal_included",
+      "title": "SQLite WAL files not included",
+      "detail": "Recent history often lives only in write-ahead logs.",
+      "fix": "Collect database, WAL and SHM files together."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-1",
+      "id": "timezone_basis_documented",
+      "title": "Timezone basis not documented",
+      "detail": "Browser timestamps misread by hours break timelines.",
+      "fix": "Document UTC basis, local offset and clock skew."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-1",
+      "id": "tool_validated",
+      "title": "Parsing tool not validated",
+      "detail": "Unvalidated parsers drop or misread records silently.",
+      "fix": "Validate the parser against known test profiles."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-2",
+      "id": "sqlite_wal_included",
+      "title": "SQLite WAL files not included",
+      "detail": "Recent history often lives only in write-ahead logs.",
+      "fix": "Collect database, WAL and SHM files together."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-2",
+      "id": "timezone_basis_documented",
+      "title": "Timezone basis not documented",
+      "detail": "Browser timestamps misread by hours break timelines.",
+      "fix": "Document UTC basis, local offset and clock skew."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-2",
+      "id": "tool_validated",
+      "title": "Parsing tool not validated",
+      "detail": "Unvalidated parsers drop or misread records silently.",
+      "fix": "Validate the parser against known test profiles."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-3",
+      "id": "sqlite_wal_included",
+      "title": "SQLite WAL files not included",
+      "detail": "Recent history often lives only in write-ahead logs.",
+      "fix": "Collect database, WAL and SHM files together."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-3",
+      "id": "timezone_basis_documented",
+      "title": "Timezone basis not documented",
+      "detail": "Browser timestamps misread by hours break timelines.",
+      "fix": "Document UTC basis, local offset and clock skew."
+    },
+    {
+      "severity": "high",
+      "subject": "browser-collection-3",
+      "id": "tool_validated",
+      "title": "Parsing tool not validated",
+      "detail": "Unvalidated parsers drop or misread records silently.",
+      "fix": "Validate the parser against known test profiles."
+    },
+    {
+      "severity": "medium",
+      "subject": "browser-collection-1",
+      "id": "exports_preserved_raw",
+      "title": "Raw exports not preserved",
+      "detail": "Only screenshots survive means nothing can be re-examined.",
+      "fix": "Preserve raw databases and full exports with the case."
+    },
+    {
+      "severity": "medium",
+      "subject": "browser-collection-1",
+      "id": "private_browsing_gaps_noted",
+      "title": "Private-browsing gaps not noted",
+      "detail": "Absence of history is not absence of activity.",
+      "fix": "Record private-mode and clearing gaps in the report."
+    },
+    {
+      "severity": "medium",
+      "subject": "browser-collection-2",
+      "id": "exports_preserved_raw",
+      "title": "Raw exports not preserved",
+      "detail": "Only screenshots survive means nothing can be re-examined.",
+      "fix": "Preserve raw databases and full exports with the case."
+    },
+    {
+      "severity": "medium",
+      "subject": "browser-collection-2",
+      "id": "private_browsing_gaps_noted",
+      "title": "Private-browsing gaps not noted",
+      "detail": "Absence of history is not absence of activity.",
+      "fix": "Record private-mode and clearing gaps in the report."
+    },
+    {
+      "severity": "medium",
+      "subject": "browser-collection-3",
+      "id": "exports_preserved_raw",
+      "title": "Raw exports not preserved",
+      "detail": "Only screenshots survive means nothing can be re-examined.",
+      "fix": "Preserve raw databases and full exports with the case."
+    },
+    {
+      "severity": "medium",
+      "subject": "browser-collection-3",
+      "id": "private_browsing_gaps_noted",
+      "title": "Private-browsing gaps not noted",
+      "detail": "Absence of history is not absence of activity.",
+      "fix": "Record private-mode and clearing gaps in the report."
+    },
+    {
+      "severity": "low",
+      "subject": "browser-collection-1",
+      "id": "analyst_notes_signed",
+      "title": "Analyst notes not signed",
+      "detail": "Unsigned notes weaken the examination record.",
+      "fix": "Sign and date contemporaneous analyst notes."
+    },
+    {
+      "severity": "low",
+      "subject": "browser-collection-2",
+      "id": "analyst_notes_signed",
+      "title": "Analyst notes not signed",
+      "detail": "Unsigned notes weaken the examination record.",
+      "fix": "Sign and date contemporaneous analyst notes."
+    },
+    {
+      "severity": "low",
+      "subject": "browser-collection-3",
+      "id": "analyst_notes_signed",
+      "title": "Analyst notes not signed",
+      "detail": "Unsigned notes weaken the examination record.",
+      "fix": "Sign and date contemporaneous analyst notes."
+    }
+  ]
+}

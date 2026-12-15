@@ -1,0 +1,28 @@
+{
+  "tool": "browser-forensics-artifact-integrity-checker",
+  "version": "1.0.0",
+  "title": "Browser Forensics Artifact Integrity Checker",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "browser-collection-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "browser-collection-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "browser-collection-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}
